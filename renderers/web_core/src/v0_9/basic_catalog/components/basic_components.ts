@@ -178,6 +178,30 @@ export const VideoApi = {
     .strict(),
 } satisfies ComponentApi;
 
+export const PdfViewerApi = {
+  name: 'PdfViewer',
+  schema: z
+    .object({
+      ...CommonProps,
+      url: DynamicStringSchema.describe(
+        'The URL of the PDF document to display.',
+      ),
+      title: DynamicStringSchema.describe(
+        'An accessible title for the PDF viewer frame.',
+      ).optional(),
+      height: z
+        .string()
+        .describe(
+          "A CSS height value for the viewer (e.g. '600px', '80vh'). Defaults to '600px'.",
+        )
+        .optional(),
+    })
+    .strict()
+    .describe(
+      "A component that renders a PDF document inline using the browser's native PDF viewer. Prefer this over Image when the content is a paginated document.",
+    ),
+} satisfies ComponentApi;
+
 export const AudioPlayerApi = {
   name: 'AudioPlayer',
   schema: z
@@ -535,6 +559,7 @@ export const BASIC_COMPONENTS: ComponentApi[] = [
   ImageApi,
   IconApi,
   VideoApi,
+  PdfViewerApi,
   AudioPlayerApi,
   RowApi,
   ColumnApi,

@@ -27,6 +27,7 @@ import { A2uiList } from "./components/List.js";
 import { A2uiImage } from "./components/Image.js";
 import { A2uiIcon } from "./components/Icon.js";
 import { A2uiVideo } from "./components/Video.js";
+import { A2uiPdfViewer } from "./components/PdfViewer.js";
 import { A2uiAudioPlayer } from "./components/AudioPlayer.js";
 import { A2uiCard } from "./components/Card.js";
 import { A2uiDivider } from "./components/Divider.js";
@@ -57,6 +58,7 @@ export const basicCatalog = new Catalog<LitComponentApi>(
     A2uiImage,
     A2uiIcon,
     A2uiVideo,
+    A2uiPdfViewer,
     A2uiAudioPlayer,
     A2uiCard,
     A2uiDivider,
